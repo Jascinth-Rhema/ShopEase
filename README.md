@@ -1,4 +1,4 @@
-# : Full-Stack flipkart E-Commerce Platform
+# SHOPEASE E-Commerce Platform
 
 A full online store with a customer storefront and an admin panel, built with **React, Node.js/Express and MongoDB**. It includes JWT authentication, a cart, checkout, Razorpay payments (test mode), order tracking, reviews, coupons and an admin dashboard.
 
