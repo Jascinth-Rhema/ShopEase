@@ -1,0 +1,8 @@
+.navbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 0 24px; background: #14532d; color: #fff; }
+.navbar h2 { color: #fff; }
+.navbar a { color: #fff; margin-left: 16px; text-decoration: none; }
+main { padding: 24px; text-align: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { border: 1px solid #ccc; border-radius: 8px; padding: 12px; }
+.card img { width: 100%; border-radius: 4px; }
+.footer { padding: 16px; text-align: center; background: #14532d; color: #fff; }
